@@ -6,13 +6,13 @@ The assessed environment is operated as a small business-to-business service pro
 
 ## Status
 
-In progress, target completion 22 November 2026. Scope, methodology, and the evidence index are complete. GOVERN, IDENTIFY, PROTECT, and DETECT are assessed; RESPOND and RECOVER remain.
+In progress, target completion 31 December 2026. Scope, methodology, and the evidence index are complete. All six Functions are assessed. The SOC 2 crosswalk, POA&M, and gap assessment report are next.
 
 | Deliverable | Status |
 |---|---|
 | Scope and methodology | Complete |
 | Evidence index, 38 artifacts | Complete |
-| Current Profile, 106 subcategories | 85 of 106 rated |
+| Current Profile, 106 subcategories | Complete |
 | CSF to SOC 2 TSC crosswalk | Not started |
 | POA&M and remediation roadmap | Not started |
 | Gap assessment report | Not started |
