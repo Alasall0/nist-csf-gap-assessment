@@ -30,7 +30,7 @@ The SOC 2 objective is the reason a CSF assessment is being performed at all. Th
 
 | Asset | Role | Network segment |
 |---|---|---|
-| OPNsense | Perimeter firewall, routing, VLAN enforcement | Gateway, 10.10.10.1 |
+| OPNsense | Perimeter firewall, routing, VLAN enforcement | Gateway, 192.0.2.1 |
 | Kali Linux | Management workstation, vulnerability scanner | Management VLAN (10) |
 | Ubuntu Server / Splunk | SIEM, log aggregation and detection | Monitoring VLAN (20) |
 | Windows Server 2022 | Domain-representative server workload | Lab-Vulnerable VLAN (30) |

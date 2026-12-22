@@ -6,7 +6,7 @@ The assessed environment is operated as a small business-to-business service pro
 
 ## Status
 
-In progress, target completion 31 December 2026. Scope, methodology, and the evidence index are complete. All six Functions are assessed. The SOC 2 crosswalk, POA&M, and gap assessment report are next.
+In progress, target completion January 2027. This is Project 4 of a [six-project portfolio](https://alasall0.github.io). Scope, methodology, and the evidence index are complete. All six Functions are assessed. The SOC 2 crosswalk, POA&M, and gap assessment report are next.
 
 | Deliverable | Status |
 |---|---|
@@ -18,14 +18,28 @@ In progress, target completion 31 December 2026. Scope, methodology, and the evi
 | Gap assessment report | Not started |
 | GRC platform evaluation | Not started |
 
+## Current results
+
+| Function | Largely | Partially | Not Implemented | Not Applicable | Total |
+|---|---|---|---|---|---|
+| Govern | 0 | 8 | 23 | 0 | 31 |
+| Identify | 0 | 15 | 6 | 0 | 21 |
+| Protect | 1 | 8 | 10 | 3 | 22 |
+| Detect | 1 | 5 | 4 | 1 | 11 |
+| Respond | 0 | 1 | 12 | 0 | 13 |
+| Recover | 0 | 2 | 6 | 0 | 8 |
+| **Total** | **2** | **39** | **61** | **4** | **106** |
+
+No subcategory is rated Fully Implemented. That rating requires evidence and a documented process that sustains the outcome, and nothing in the environment meets both conditions yet. Governance and Respond hold the largest gaps, which is expected in an environment built from the technical side up.
+
 ## Repository structure
 
 | Path | Contents |
 |---|---|
-| `docs/` | Methodology, gap assessment report, platform evaluation |
-| `assessment/` | Current and Target Profile across all 106 subcategories |
-| `crosswalk/` | Mapping from CSF subcategories to Trust Services Criteria |
-| `poam/` | Prioritized remediation roadmap |
+| `docs/` | Methodology. The gap assessment report and platform evaluation will be added here |
+| `assessment/` | Current and Target Profile across all 106 subcategories, evidence index, and data dictionary |
+| `crosswalk/` (planned) | Mapping from CSF subcategories to Trust Services Criteria |
+| `poam/` (planned) | Prioritized remediation roadmap |
 
 ## Approach
 
@@ -41,6 +55,14 @@ Evidence means a committed artifact, a capturable configuration state, or a docu
 
 The evidence cited throughout this assessment comes from three preceding projects:
 
-- [Network segmentation and architecture baseline](#)
-- [Detection engineering and SIEM coverage](#)
-- [Vulnerability management program](#)
+- [Network segmentation and architecture baseline](https://github.com/Alasall0/network-security-baseline), with its policy layer in [grc-program](https://github.com/Alasall0/grc-program)
+- [Detection engineering and SIEM coverage](https://github.com/Alasall0/splunk-siem-detections)
+- [Vulnerability management program](https://github.com/Alasall0/vulnerability-management)
+
+Evidence citations are pinned to specific commits, so each rating points to the artifact as it stood when it was assessed. Later corrections in those repositories do not change what was rated.
+
+Internal addresses in this repository are replaced with documentation ranges (RFC 5737).
+
+## Author
+
+Anthony LaSalle. [Portfolio](https://alasall0.github.io) and [LinkedIn](https://www.linkedin.com/in/anthony-lasalle-1819891b7).
